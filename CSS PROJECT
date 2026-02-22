@@ -1,0 +1,119 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+    <!-- NAVIGATION BAR -->
+    <nav class="bg-blue-600 text-white p-4">
+        <div class="flex justify-between items-center">
+            <h1 class="text-xl font-bold">Tadashi Hamad</h1>
+            <ul class="flex gap-6">
+                <li><a href="#about" class="hover:underline">About</a></li>
+                <li><a href="#skills" class="hover:underline">Skills</a></li>
+                <li><a href="#contact" class="hover:underline">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO / ABOUT SECTION -->
+    <section id="about" class="p-8 text-center">
+        <img 
+            src="https://i.pravatar.cc/200" 
+            alt="Profile Photo"
+            class="rounded-full mx-auto mb-4"
+        >
+        <h2 class="text-2xl font-bold">Hi, I'm Tadashi Hamad </h2>
+        <p class="mt-2 text-gray-700 max-w-xl mx-auto">
+            I'm a passionate web developer based in Nairobi, Kenya.
+            I love building beautiful websites and learning HTML, CSS,
+            and JavaScript to create amazing user experiences.
+        </p>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="p-8 bg-white">
+        <h2 class="text-2xl font-bold text-center mb-6">
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+
+            <!-- Skill 1 -->
+            <div class="p-4 border rounded-lg shadow">
+                <h3 class="font-bold text-lg">HTML</h3>
+                <p>Semantic markup and page structure</p>
+            </div>
+
+            <!-- Skill 2 -->
+            <div class="p-4 border rounded-lg shadow">
+                <h3 class="font-bold text-lg">CSS</h3>
+                <p>Styling, layout, and animations</p>
+            </div>
+
+            <!-- Skill 3 -->
+            <div class="p-4 border rounded-lg shadow">
+                <h3 class="font-bold text-lg">JavaScript</h3>
+                <p>Interactive features and logic</p>
+            </div>
+
+            <!-- Skill 4 -->
+            <div class="p-4 border rounded-lg shadow">
+                <h3 class="font-bold text-lg">Responsive Design</h3>
+                <p>Mobile-friendly websites</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="p-8 text-center">
+        <h2 class="text-2xl font-bold mb-6">Contact Me 0792359374</h2>
+
+        <form class="max-w-md mx-auto space-y-4">
+            <div>
+                <label class="block text-left">Tadashi Hamad</label>
+                <input 
+                    type="text" 
+                    placeholder="Tadashi Hamad"
+                    class="w-full p-2 border rounded"
+                >
+            </div>
+
+            <div>
+                <label class="block text-left">Email</label>
+                <input 
+                    type="email" 
+                    placeholder="josephnduati849@gmail.com"
+                    class="w-full p-2 border rounded"
+                >
+            </div>
+
+            <div>
+                <label class="block text-left">Message</label>
+                <textarea 
+                    rows="4"
+                    placeholder="Write your message here..."
+                    class="w-full p-2 border rounded"
+                ></textarea>
+            </div>
+
+            <button 
+                type="submit"
+                class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700"
+            >
+                Send Message
+            </button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-800 text-white text-center p-4 mt-6">
+        <p>© 2026 Tadashi Hamad. Built with ❤️ and Tailwind CSS.</p>
+    </footer>
+
+</body>
+</html>
