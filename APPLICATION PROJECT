@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <header>
+            <p>SCOLARSHIP APPLICATION </p>
+        </header>
+        <main>
+            <P>Please complete the forms by answering all questions. use the submit by email button or return the completed formto the department of statistics and economic planning.</P>
+            <section>
+                <form> 
+                    <fieldset>
+                        <legend>SCOLARSHIP APPLICATION</legend><BR></BR>
+                        <label for="first name">first name</label>
+                        <input type="text"><br><br>
+                        <label for="last name">last name</label>
+                        <input type="text"><br><br>
+                        <label for="gender">gender</label>
+                        <input type="checkbox"><label for="male">male</label>
+                        <input type="checkbox"><label for="female">female</label>
+                    </fieldset>
+
+
+                    <fieldset>
+                        <legend>CONTACT AND ADDRESS INFORMATION </legend><BR></BR>
+                        <label for="Email address">Email address</label>
+                        <input type="text"><br><br>
+                        <label for="phone number">phone number</label>
+                        <input type="text"><br><br>
+                        <label for="street address">street address</label>
+                        <input type="text"><br><br>
+                        <label for="zip/postal code">zip/postasl code</label>
+                        <input type="text"><br><br>
+                    </fieldset>
+                    <fieldset>
+                        <legend>PREFERENCES AND INTREST</legend><BR></BR>
+                        <label for="favorite colour">favorite colour</label>
+                        <input type="color"><br><br>
+                        <label for="avilability">avilability</label>
+                        <input type="text"><br><br>
+                        <label for="educational level">educational level</label>
+                        <input type="text"><br><br>
+                        <label for="creat password">creat password</label>
+                        <input type="text"><br><br>
+                        <label for="confirm password">confirm password</label>
+                        <input type="text"><br><br>
+                        <input type="checkbox"> <label for="technology">technology</label><br>
+                        <input type="checkbox"><label for="sports">sports</label><br>
+                        <input type="checkbox"><label for="music">music</label><br>
+                    </fieldset>
+                    <fieldset>
+                        <legend>FEEDBACK AND ADDITIONAL INFORMATION</legend><BR></BR>
+                        <label for="tell us more about yourself">tell us more about yourself</label>
+                        <input type="text"><br><br>
+                        <label for="suggestions for improvement">suggestions for improvement</label>
+                        <input type="text"><br><br>
+                        <label for="how did you hear about us">how did you hear about us</label>
+                        <input type="text"><br><br>
+                        <input type="checkbox"><label for="agree to terms and conditions">agree to terms and conditions</label><br><br>
+                        <input type="checkbox"><label for="i agree to the privacy policy">i agree to the privacy policy</label><br><br>
+                        <button>submit</button>
+                    </fieldset>
+                </form>
+            </section>
+        </MAIN>
+    </body>
+</html>
